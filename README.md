@@ -1,0 +1,1 @@
+Practicing Data Structures and Algorithms in Java with a focus on problem-solving, optimized solutions, and time and space complexity. Experienced with arrays, linked lists, stacks, queues, trees, graphs, recursion, backtracking, greedy algorithms, and dynamic programming.
